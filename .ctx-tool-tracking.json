@@ -1,0 +1,415 @@
+{
+  "timestamp": "2025-09-28T11:39:12+08:00",
+  "scope": "project",
+  "base_path": ".",
+  "files": [
+    {
+      "path": ".claude/agents/codebase-analyst.md",
+      "md5": "04a8b65efe44d2a964f0306671f9d1d9",
+      "size": 3411,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/agents/library-researcher.md",
+      "md5": "1cde0bdc23da2dc70f879d28b3901a5d",
+      "size": 3004,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/code-quality/refactor-simple.md",
+      "md5": "caa716d6d2b4a3229ae19229d94bbe3a",
+      "size": 849,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/code-quality/review-general.md",
+      "md5": "632496c0213f26e7177af9932a2964b1",
+      "size": 2444,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/code-quality/review-staged-unstaged.md",
+      "md5": "5bfd22091a9960e9f73ea2419431b2d2",
+      "size": 2242,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/development/create-pr.md",
+      "md5": "696812554d870047eac4627d98ea272c",
+      "size": 1901,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/development/debug-RCA.md",
+      "md5": "3094fdb87f69d2496a75a7323cf74b94",
+      "size": 2554,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/development/new-dev-branch.md",
+      "md5": "0fe616a41cafb4b63c182eb28e87ac12",
+      "size": 211,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/development/onboarding.md",
+      "md5": "1adf32ac156691c32cbeeea6dbae1210",
+      "size": 3070,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/development/prime-core.md",
+      "md5": "d7d48e33f60ff2141b1d8ec26151fe4f",
+      "size": 614,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/development/smart-commit.md",
+      "md5": "33e8b605b7ec3aa850b2b2f20d736afe",
+      "size": 1193,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/git-operations/conflict-resolver-general.md",
+      "md5": "b0891f61baa85444770a000ec189ec55",
+      "size": 1904,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/git-operations/conflict-resolver-specific.md",
+      "md5": "f7edc319e328fc80c17eaaa46027eb2b",
+      "size": 1247,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/git-operations/smart-resolver.md",
+      "md5": "c71d979d7dea1ad304e3929c2e4b527b",
+      "size": 1915,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/prp-commands/api-contract-define.md",
+      "md5": "a04eeb9dbbbac433db49d4d930496101",
+      "size": 3032,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/prp-commands/prp-base-create.md",
+      "md5": "58a0287f549b35b464c96eb0995ecf6c",
+      "size": 4777,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/prp-commands/prp-base-execute.md",
+      "md5": "7713a82e30555c5938a29177ce73ef58",
+      "size": 2529,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/prp-commands/prp-planning-create.md",
+      "md5": "8a7b984f5277c5c14c6d7e365020e874",
+      "size": 3109,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/prp-commands/prp-poc-create-parallel.md",
+      "md5": "17fbfc1cb995aa6373947a22d850770e",
+      "size": 10950,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/prp-commands/prp-poc-execute-parallel.md",
+      "md5": "930bcc62fe1213fbc2f473c30058e34b",
+      "size": 12893,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/prp-commands/prp-spec-create.md",
+      "md5": "670b35d2a12b8847a72f86f5e25f8d9e",
+      "size": 2790,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/prp-commands/prp-spec-execute.md",
+      "md5": "4dd9e61f03062ecfcb6584a78e00c1ae",
+      "size": 847,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/prp-commands/prp-story-create.md",
+      "md5": "746cd42331e0a50ebe4323e029e8e2b1",
+      "size": 5372,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/prp-commands/prp-story-execute.md",
+      "md5": "312301befa3c77a7f8d3a51558454e7d",
+      "size": 2302,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/prp-commands/prp-task-create.md",
+      "md5": "95c3bbdb039ca65bac2813338b8d6a75",
+      "size": 2172,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/prp-commands/prp-task-execute.md",
+      "md5": "5c01bb055b77679ab0c9a0897c7595f0",
+      "size": 426,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/prp-commands/prp-ts-create.md",
+      "md5": "15ebe6840f0eaa941df7c9d280a7d282",
+      "size": 6443,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/prp-commands/prp-ts-execute.md",
+      "md5": "60cb992ffc9b6a4bc620f9a812483ba9",
+      "size": 3710,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/prp-commands/task-list-init.md",
+      "md5": "4533179128fc450211cd26d18006a6b7",
+      "size": 1064,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/rapid-development/experimental/create-base-prp-parallel.md",
+      "md5": "b84448dd888471299ea525f8120c6c54",
+      "size": 8069,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/rapid-development/experimental/create-planning-parallel.md",
+      "md5": "5004fd3adc94d0f8c6e41f9b67ea4cb7",
+      "size": 6708,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/rapid-development/experimental/hackathon-prp-parallel.md",
+      "md5": "deaea7fb230cba9e7d62f2add597543f",
+      "size": 11066,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/rapid-development/experimental/hackathon-research.md",
+      "md5": "d8894b340b9c9f2b377c746125d52a6f",
+      "size": 34629,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/rapid-development/experimental/parallel-prp-creation.md",
+      "md5": "69af1005e5da0f8af825388f7ad01d12",
+      "size": 18017,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/rapid-development/experimental/prp-analyze-run.md",
+      "md5": "9feff790a392b57d9dd0626e00175b0a",
+      "size": 21628,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/rapid-development/experimental/prp-validate.md",
+      "md5": "3026cf7e82fe2f97bdb352f0f8c10e48",
+      "size": 4901,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/rapid-development/experimental/user-story-rapid.md",
+      "md5": "7b99362b8122f889525a4595400cddde",
+      "size": 2907,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/typescript/TS-create-base-prp.md",
+      "md5": "84fdee8d5b011aa9090bab4b1b5c377f",
+      "size": 4031,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/typescript/TS-execute-base-prp.md",
+      "md5": "5dae10cff76414e8c34941379088f76e",
+      "size": 1984,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/typescript/TS-review-general.md",
+      "md5": "2760d59f9b3619a5bc3d318de475a966",
+      "size": 6814,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": ".claude/commands/typescript/TS-review-staged-unstaged.md",
+      "md5": "6417a8c361fac50f496e86b637404511",
+      "size": 4046,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/README.md",
+      "md5": "30a7baac76492fbf657f5fb16fb08efe",
+      "size": 2567,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/STORY_WORKFLOW_GUIDE.md",
+      "md5": "75690093ba6535d74d47e05c71ba2228",
+      "size": 5441,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/ai_docs/build_with_claude_code.md",
+      "md5": "f718ffb7810b0b6c9b639db7974e36cf",
+      "size": 21380,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/ai_docs/cc_administration.md",
+      "md5": "a5c51a94d3446c765a524c89ea8c6186",
+      "size": 21051,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/ai_docs/cc_cli.md",
+      "md5": "75accc96f2335226e0ff3e9b7af3676d",
+      "size": 11047,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/ai_docs/cc_commands.md",
+      "md5": "397206da7e6c356082b95317d9d8cdc1",
+      "size": 8998,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/ai_docs/cc_containers.md",
+      "md5": "fd990d461e82a63276bbc65e036c7367",
+      "size": 4281,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/ai_docs/cc_deployment.md",
+      "md5": "9db8618aebbb2204eed423d38077a0c7",
+      "size": 46231,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/ai_docs/cc_hooks.md",
+      "md5": "e6f2eeef934983e9c4c0222fe1408414",
+      "size": 37467,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/ai_docs/cc_mcp.md",
+      "md5": "093b563cc47e46ead510a007298d83e1",
+      "size": 15149,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/ai_docs/cc_monitoring.md",
+      "md5": "94ded5ceefa606ed3f167170ef2a0d87",
+      "size": 61793,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/ai_docs/cc_settings.md",
+      "md5": "5b053387051032cd687ded292f986625",
+      "size": 33924,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/ai_docs/cc_troubleshoot.md",
+      "md5": "00bfe846003801954ce827f4d2fd860d",
+      "size": 5360,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/ai_docs/getting_started.md",
+      "md5": "af31711f53bb35b6e861a25c102b4087",
+      "size": 34126,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/ai_docs/github_actions.md",
+      "md5": "de01f2440e6e804d26421d21f34be160",
+      "size": 22526,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/ai_docs/hooks.md",
+      "md5": "62e352b8f20dfb52da7ed47c5ce4cf9f",
+      "size": 5927,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/ai_docs/subagents.md",
+      "md5": "192f9125ee8f0dcaed2c137bf084c93a",
+      "size": 11814,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/example-from-workshop-mcp-crawl4ai-refactor-1.md",
+      "md5": "bb60655ea01c5c9146dccdfb0c1870d7",
+      "size": 15294,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/pydantic-ai-prp-creation-agent-parallel.md",
+      "md5": "92c40c01c1162a47f93bebca68f0e086",
+      "size": 24573,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/scripts/prp_runner.py",
+      "md5": "3a24e635a7ec37445039d08184c4f7ea",
+      "size": 10223,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/templates/prp_base.md",
+      "md5": "600fda102455a934f699bf7ec05d8bab",
+      "size": 10161,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/templates/prp_base_typescript.md",
+      "md5": "9b1b61fa2aab95c7c448372bb2badede",
+      "size": 11514,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/templates/prp_planning.md",
+      "md5": "87f4565cb91564a6ff84949573ae742a",
+      "size": 7678,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/templates/prp_poc_react.md",
+      "md5": "5b53e2423fffcb3461765a16e8488323",
+      "size": 12941,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/templates/prp_spec.md",
+      "md5": "4b76669df2d63607931cb9c19d457988",
+      "size": 1850,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/templates/prp_story_task.md",
+      "md5": "77332553a572d4b34e39b9061b5dbf68",
+      "size": 5492,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    },
+    {
+      "path": "PRPs/templates/prp_task.md",
+      "md5": "41c80961cb9b0c04f39ae298291619c1",
+      "size": 4254,
+      "source": "/var/folders/nk/24y_9cnn1sg2bnfp4ljdtxf80000gn/T/ctx-tool-1635176275"
+    }
+  ]
+}
