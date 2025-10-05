@@ -1,0 +1,10 @@
+services:
+  event-server:
+    image: obs:0.1.0
+    ports:
+      - "4000:4000"
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

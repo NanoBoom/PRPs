@@ -4,6 +4,55 @@ Generate a comprehensive specification-driven PRP with clear transformation goal
 
 ## Specification: $ARGUMENTS
 
+## Core Design Philosophy
+
+**These principles guide specification and transformation design. When in doubt, do less.**
+
+### 1. KISS - Keep It Simple, Stupid
+
+- Prefer incremental changes over big bang rewrites
+- Simple refactoring beats complex architectural overhauls
+- If transformation requires >5 major steps, break it down further
+
+### 2. Ockham's Razor - Entities should not be multiplied without necessity
+
+- Don't introduce new patterns unless current ones are fundamentally broken
+- Every new abstraction in the spec must justify its existence
+- Reuse existing codebase patterns wherever possible
+
+### 3. YAGNI - You Aren't Gonna Need It
+
+- **Only transform what's causing actual problems NOW**
+- Don't "fix" code that's working fine
+- Skip "while we're at it" scope creep
+
+### 4. DRY - Don't Repeat Yourself
+
+- Consolidate duplicated logic during transformation
+- But: don't force abstraction where duplication is clearer
+- Extract common patterns found during current state analysis
+
+### 5. Single Responsibility Principle
+
+- Each transformation task should change one thing
+- Don't mix refactoring with feature additions
+- Separate concerns in task breakdown
+
+**Specification Reality Checks:**
+
+```
+❌ "While refactoring X, let's also improve Y and Z" → Focus on X only
+❌ "Rewrite everything to be more flexible" → Fix specific pain points
+❌ "Create perfect abstraction layer" → Solve concrete problem simply
+✅ "Is this transformation fixing a real, current issue?" → This is the filter
+```
+
+**Transformation Red Flags (Reject if found):**
+- 🚫 Scope creep beyond stated pain points
+- 🚫 "Modernize" tasks without clear benefit
+- 🚫 Introducing patterns not in existing codebase
+- 🚫 Tasks that don't map to measurable improvements
+
 ## Analysis Process
 
 1. **Current State Assessment**
@@ -109,13 +158,31 @@ Save as: `SPEC_PRP/PRPs/{spec-name}.md`
 
 ## Quality Checklist
 
-- [ ] Current state fully documented
-- [ ] Desired state clearly defined
-- [ ] All objectives measurable
-- [ ] Tasks ordered by dependency
+### Design Principle Compliance (Must Pass First)
+
+- [ ] ✅ KISS: Transformation is incremental, not big bang rewrite
+- [ ] ✅ Ockham's Razor: Reuses existing patterns, adds nothing unnecessary
+- [ ] ✅ YAGNI: Only fixes actual, current pain points
+- [ ] ✅ DRY: Consolidates duplication found in current state
+- [ ] ✅ SRP: Each task changes one thing, cleanly separated
+
+### Specification Completeness
+
+- [ ] Current state fully documented with specific pain points
+- [ ] Desired state clearly defined with measurable benefits
+- [ ] All objectives measurable and tied to real issues
+- [ ] Tasks ordered by dependency and risk
 - [ ] Each task has validation that AI can run
 - [ ] Risks identified with mitigations
 - [ ] Rollback strategy included
 - [ ] Integration points noted
 
-Remember: Focus on the transformation journey, not just the destination.
+### Red Flags (Reject Spec if found)
+
+- [ ] 🚫 Scope includes "nice to have" improvements
+- [ ] 🚫 Tasks that don't address documented pain points
+- [ ] 🚫 New patterns introduced without justification
+- [ ] 🚫 "While we're at it" transformations
+- [ ] 🚫 Benefits described as "future-proofing" or "flexibility"
+
+Remember: Focus on the transformation journey, not just the destination. **Transform only what's broken.**

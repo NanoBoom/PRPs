@@ -15,6 +15,55 @@ Create a comprehensive TypeScript PRP that enables **one-pass implementation suc
 
 **Therefore**: Your research and context curation directly determines implementation success. Incomplete context = implementation failure.
 
+## Core Design Philosophy
+
+**These principles guide TypeScript/React PRP creation. When in doubt, do less.**
+
+### 1. KISS - Keep It Simple, Stupid
+
+- Simple component hierarchies beat complex nested structures
+- Prefer basic hooks over custom abstractions
+- If TypeScript types need >3 levels of nesting, simplify
+
+### 2. Ockham's Razor - Entities should not be multiplied without necessity
+
+- Don't create new components unless feature requires them
+- Reuse existing TypeScript interfaces/types from codebase
+- Every new file/component must justify its existence
+
+### 3. YAGNI - You Aren't Gonna Need It
+
+- **Only implement features the PRP explicitly requires**
+- No "flexible" component APIs for hypothetical use cases
+- Skip generic abstractions until actually needed
+
+### 4. DRY - Don't Repeat Yourself
+
+- Reuse existing hooks, utilities, and components
+- Extract shared TypeScript types to common locations
+- But: prefer clear duplication over forced abstraction
+
+### 5. Single Responsibility Principle
+
+- Each component does ONE thing well
+- Separate data fetching from presentation
+- Keep hooks focused on single concerns
+
+**TypeScript/React Reality Checks:**
+
+```
+❌ "Create flexible component system for future needs" → Build for current feature
+❌ "Abstract this into reusable hook" → Use existing patterns first
+❌ "Add all possible prop variants" → Only props actually needed
+✅ "Does the feature explicitly require this?" → This is the filter
+```
+
+**PRP Creation Red Flags (Remove if found):**
+- 🚫 Components with >5 props "for flexibility"
+- 🚫 Custom hooks not based on existing patterns
+- 🚫 TypeScript generic types without concrete use
+- 🚫 Server/Client component complexity beyond requirements
+
 ## Research Process
 
 > During the research process, create clear tasks and spawn as many agents and subagents as needed using the batch tools. The deeper research we do here the better the PRP will be. we optminize for chance of success and not for speed.
@@ -84,6 +133,14 @@ Save as: `PRPs/{feature-name}.md`
 
 ## TypeScript PRP Quality Gates
 
+### Design Principle Compliance (Must Pass First)
+
+- [ ] ✅ KISS: Component hierarchy is simple, types are straightforward
+- [ ] ✅ Ockham's Razor: Every component/type justified by feature requirements
+- [ ] ✅ YAGNI: No "flexible" APIs or hypothetical feature support
+- [ ] ✅ DRY: Reuses existing hooks/components/types from codebase
+- [ ] ✅ SRP: Each component has single, clear responsibility
+
 ### Context Completeness Check
 
 - [ ] Passes "No Prior Knowledge" test from TypeScript template
@@ -108,6 +165,15 @@ Save as: `PRPs/{feature-name}.md`
 - [ ] Component patterns specify Server vs Client component usage
 - [ ] Type definitions are comprehensive and follow existing patterns
 
+### Red Flags (Reject PRP if found)
+
+- [ ] 🚫 Components created "for potential reuse"
+- [ ] 🚫 TypeScript generic types without concrete application
+- [ ] 🚫 Custom hooks not based on existing patterns
+- [ ] 🚫 Props added "for future extensibility"
+- [ ] 🚫 Complex component hierarchies beyond feature needs
+- [ ] 🚫 Abstraction layers without immediate use case
+
 ## Success Metrics
 
 **Confidence Score**: Rate 1-10 for one-pass TypeScript implementation success likelihood
@@ -115,3 +181,7 @@ Save as: `PRPs/{feature-name}.md`
 **Quality Standard**: Minimum 8/10 required before PRP approval
 
 **Validation**: The completed PRP should enable an AI agent unfamiliar with the TypeScript/React codebase to implement the feature successfully using only the PRP content and codebase access, with full type safety and React best practices.
+
+**Design Discipline**: Every component, type, and hook in the PRP must be justified by the feature requirements. No speculative abstractions, no "future-proofing", no unnecessary complexity.
+
+**Remember: Create minimal TypeScript PRPs that fulfill feature requirements exactly, using existing patterns wherever possible.**

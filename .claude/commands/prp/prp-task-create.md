@@ -4,6 +4,55 @@ Generate a comprehensive task list for focused changes with validation.
 
 ## Task: $ARGUMENTS
 
+## Core Design Philosophy
+
+**These principles guide task breakdown and planning. When in doubt, do less.**
+
+### 1. KISS - Keep It Simple, Stupid
+
+- Break complex tasks into simple, atomic steps
+- Each task should be explainable in one sentence
+- Prefer multiple simple tasks over one complex task
+
+### 2. Ockham's Razor - Entities should not be multiplied without necessity
+
+- Don't add tasks unless they solve a specific problem
+- Don't create unnecessary intermediate steps
+- Each task must justify its existence in the workflow
+
+### 3. YAGNI - You Aren't Gonna Need It
+
+- **Only include tasks required to complete current change**
+- Skip "preparatory" tasks for hypothetical future work
+- No tasks for "nice to have" improvements
+
+### 4. DRY - Don't Repeat Yourself
+
+- Consolidate similar tasks into one where appropriate
+- Use existing helper functions rather than rewriting
+- Reference existing patterns rather than creating new ones
+
+### 5. Single Responsibility Principle
+
+- Each task changes ONE thing
+- Don't bundle unrelated changes in same task
+- Separate setup, execution, and validation clearly
+
+**Task Planning Reality Checks:**
+
+```
+❌ "Add this task in case we need it later" → Only current requirements
+❌ "Bundle these changes for efficiency" → Keep tasks atomic and focused
+❌ "Create new pattern while fixing bug" → One concern per task
+✅ "Is this task essential for current change?" → This is the filter
+```
+
+**Task PRP Red Flags (Remove if found):**
+- 🚫 Tasks for features not in current scope
+- 🚫 "Preparatory" tasks for future work
+- 🚫 Tasks that mix unrelated changes
+- 🚫 Overly complex tasks needing >3 validation steps
+
 ## Analysis Process
 
 1. **Scope Definition**
@@ -96,13 +145,30 @@ Save as: `TASK_PRP/PRPs/{task-name}.md`
 
 ## Quality Checklist
 
-- [ ] All changes identified
-- [ ] Dependencies mapped
-- [ ] Each task has validation
-- [ ] Rollback steps included
+### Design Principle Compliance (Must Pass First)
+
+- [ ] ✅ KISS: Each task is simple and atomic
+- [ ] ✅ Ockham's Razor: Every task justified, no unnecessary steps
+- [ ] ✅ YAGNI: Only tasks for current change, no future prep
+- [ ] ✅ DRY: Similar tasks consolidated, existing patterns reused
+- [ ] ✅ SRP: Each task changes ONE thing only
+
+### Task Completeness
+
+- [ ] All changes identified and scoped
+- [ ] Dependencies mapped correctly
+- [ ] Each task has specific validation
+- [ ] Rollback steps included for each task
 - [ ] Debug strategies provided
 - [ ] Performance impact noted
-- [ ] Security checked
+- [ ] Security implications checked
 - [ ] No missing edge cases
 
-Remember: Small, focused changes with immediate validation.
+### Red Flags (Reject Task PRP if found)
+
+- [ ] 🚫 Tasks bundling multiple unrelated changes
+- [ ] 🚫 "Preparatory" tasks for hypothetical needs
+- [ ] 🚫 Complex tasks requiring extensive explanation
+- [ ] 🚫 Scope creep beyond stated change
+
+Remember: Small, focused changes with immediate validation. **Each task should do ONE thing well.**

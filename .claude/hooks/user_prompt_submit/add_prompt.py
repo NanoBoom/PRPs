@@ -123,15 +123,15 @@ def main():
         args = parser.parse_args()
 
         # Read JSON input from stdin
-        # input_data = json.loads(sys.stdin.read())
+        input_data = json.loads(sys.stdin.read())
 
         # test data input_data
-        input_data = {
-            "session_id": "test-session-123",
-            "prompt": "Hello, how are you?",
-            "user_id": "user-456",
-            "cwd": "/Users/fanlz/Projects/doodleEsc/PRPs",
-        }
+        # input_data = {
+        #     "session_id": "test-session-123",
+        #     "prompt": "Hello, how are you?",
+        #     "user_id": "user-456",
+        #     "cwd": "/Users/fanlz/Projects/doodleEsc/PRPs",
+        # }
 
         # Extract session_id and prompt
         session_id = input_data.get("session_id", "unknown")

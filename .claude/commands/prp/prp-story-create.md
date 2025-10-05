@@ -22,6 +22,55 @@ Remember that subagents will only receive their details from you, the user has n
 
 Create detailed todos and spawn parallel subagents to analyze (Use specialized subagents when apropriate):
 
+## Core Design Philosophy
+
+**These principles guide PRP creation and task decomposition. When in doubt, do less.**
+
+### 1. KISS - Keep It Simple, Stupid
+
+- Break story into simplest possible tasks
+- Each task should be straightforward to implement
+- Avoid complex multi-step tasks; split them
+
+### 2. Ockham's Razor - Entities should not be multiplied without necessity
+
+- Don't create tasks unless story explicitly requires them
+- Reuse existing patterns found in codebase
+- Every task must justify its existence for the story
+
+### 3. YAGNI - You Aren't Gonna Need It
+
+- **Only create tasks for current story requirements**
+- No "preparatory" tasks for hypothetical future stories
+- Skip "nice to have" features not in acceptance criteria
+
+### 4. DRY - Don't Repeat Yourself
+
+- Leverage MIRROR keyword to reuse existing patterns
+- Identify and reuse common codebase utilities
+- Consolidate similar tasks where appropriate
+
+### 5. Single Responsibility Principle
+
+- Each task changes ONE thing only
+- Don't bundle multiple concerns in same task
+- Separate CREATE, UPDATE, and TEST tasks clearly
+
+**Story PRP Reality Checks:**
+
+```
+❌ "Add this task for potential future stories" → Current story only
+❌ "Bundle multiple changes for efficiency" → Keep tasks atomic
+❌ "Create flexible abstraction while implementing" → Use existing patterns
+✅ "Does this story's acceptance criteria require this?" → This is the filter
+```
+
+**PRP Creation Red Flags (Remove if found):**
+- 🚫 Tasks beyond story acceptance criteria
+- 🚫 "Future-proofing" tasks not in current story
+- 🚫 New patterns when existing ones work
+- 🚫 Complex tasks mixing multiple concerns
+
 ## Analysis Process
 
 ### Phase 1: Story Decomposition
@@ -111,6 +160,14 @@ For each task, design validation that:
 
 ## Quality Criteria
 
+### Design Principle Compliance (Must Pass First)
+
+- [ ] ✅ KISS: All tasks are simple and atomic
+- [ ] ✅ Ockham's Razor: Every task justified by story requirements
+- [ ] ✅ YAGNI: No tasks for hypothetical future needs
+- [ ] ✅ DRY: Existing patterns reused via MIRROR/existing utilities
+- [ ] ✅ SRP: Each task has single, clear responsibility
+
 ### Task Clarity
 
 - [ ] The PRP is clear and concise and follows KISS principle
@@ -131,6 +188,13 @@ For each task, design validation that:
 - [ ] Edge cases considered
 - [ ] Error handling included where needed
 
+### Red Flags (Reject PRP if found)
+
+- [ ] 🚫 Tasks outside story acceptance criteria
+- [ ] 🚫 "Future-proofing" or preparatory tasks
+- [ ] 🚫 New abstractions when existing patterns work
+- [ ] 🚫 Complex tasks bundling multiple changes
+
 ## Output
 
 Save as: `PRPs/story_{kebab-case-summary}.md`
@@ -140,3 +204,6 @@ Save as: `PRPs/story_{kebab-case-summary}.md`
 **Implementation Ready**: Another developer could execute these tasks without additional context
 **Validation Complete**: Every task has atleast one working validation command
 **Pattern Consistent**: Tasks follow existing codebase conventions
+**Scope Discipline**: Every task maps directly to story acceptance criteria, nothing more
+
+**Remember: Create minimal PRPs that fulfill the story requirements exactly, using existing patterns wherever possible.**

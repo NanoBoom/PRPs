@@ -1,0 +1,14 @@
+{
+  "source_app": "PRPs",
+  "session_id": "fa4be88e-74c9-4d0c-9fd6-1a35c481d554",
+  "hook_event_type": "UserPromptSubmit",
+  "payload": {
+    "session_id": "fa4be88e-74c9-4d0c-9fd6-1a35c481d554",
+    "transcript_path": "/Users/fanlz/.claude/projects/-Users-fanlz-Projects-doodleEsc-PRPs/fa4be88e-74c9-4d0c-9fd6-1a35c481d554.jsonl",
+    "cwd": "/Users/fanlz/Projects/doodleEsc/PRPs",
+    "permission_mode": "default",
+    "hook_event_name": "UserPromptSubmit",
+    "prompt": "hello"
+  },
+  "timestamp": 1759484230435
+}

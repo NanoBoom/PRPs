@@ -14,6 +14,49 @@ PRPs enable working TypeScript/React code on the first attempt through:
 
 **Your Goal**: Transform the PRP into working TypeScript code that passes all validation gates and maintains type safety.
 
+## Core Implementation Principles
+
+**These principles guide every TypeScript/React implementation decision. When in doubt, choose simpler.**
+
+### 1. KISS - Keep It Simple, Stupid
+
+- Write straightforward TypeScript code, avoid type gymnastics
+- Simple component logic beats clever abstractions
+- If types become complex, question the component design
+
+### 2. Ockham's Razor - Entities should not be multiplied without necessity
+
+- Don't create new components/types beyond PRP requirements
+- Reuse existing interfaces, hooks, and utilities from codebase
+- Every new file/component must be explicitly in the PRP
+
+### 3. YAGNI - You Aren't Gonna Need It
+
+- **Only implement what the PRP explicitly requires**
+- No "flexible" props or generic handlers for hypothetical cases
+- No custom hooks unless PRP specifies them
+
+### 4. DRY - Don't Repeat Yourself
+
+- Use existing utilities and shared components
+- Extract common types to shared locations
+- But: prefer clear code over forced abstraction
+
+### 5. Single Responsibility Principle
+
+- Each component does ONE thing well
+- Separate data fetching from UI rendering
+- Keep hooks focused on single concerns
+
+**TypeScript/React Implementation Reality Checks:**
+
+```
+❌ "Let me add extra props for flexibility" → Only props in PRP
+❌ "I'll create a custom hook for this" → Use existing patterns first
+❌ "This needs a more sophisticated type" → Follow PRP type definitions
+✅ "Does the PRP explicitly require this?" → This is the filter
+```
+
 ## Execution Process
 
 1. **Load PRP**
@@ -52,6 +95,15 @@ PRPs enable working TypeScript/React code on the first attempt through:
    **Each level must pass before proceeding to the next.**
 
 5. **Completion Verification**
+
+   **Design Principle Compliance:**
+   - [ ] ✅ KISS: TypeScript code is straightforward, no type gymnastics
+   - [ ] ✅ Ockham's Razor: No components/types beyond PRP requirements
+   - [ ] ✅ YAGNI: Only implemented what PRP requires, no extra features
+   - [ ] ✅ DRY: Used existing utilities/components/types from codebase
+   - [ ] ✅ SRP: Each component has single, clear responsibility
+
+   **PRP Validation:**
    - Work through the Final Validation Checklist in the PRP
    - Verify all Success Criteria from the "What" section are met
    - Confirm all Anti-Patterns were avoided (especially TypeScript/React-specific ones)
@@ -64,3 +116,13 @@ PRPs enable working TypeScript/React code on the first attempt through:
 - React hydration issues between server and client
 - Next.js App Router specific requirements
 - Component prop interface violations
+
+**Over-Engineering Red Flags (Fix if found):**
+- 🚫 Components with props not in PRP specifications
+- 🚫 Custom hooks not specified in PRP
+- 🚫 Complex TypeScript generics beyond PRP requirements
+- 🚫 New abstractions when existing patterns work
+- 🚫 "Flexible" component APIs for hypothetical use cases
+- 🚫 Type definitions more complex than necessary
+
+**Remember: Implement exactly what the PRP requires using existing TypeScript/React patterns, nothing more.**

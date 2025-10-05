@@ -4,6 +4,57 @@ Feature: $ARGUMENTS
 
 ## Task: Create detailed API contract specification for backend/frontend coordination
 
+## Core API Design Principles
+
+**These principles guide contract design. When in doubt, do less.**
+
+### 1. KISS - Keep It Simple, Stupid
+
+- Simple, flat endpoints over nested routes
+- Avoid complex query parameter combinations
+- Standard REST verbs, no custom actions unless absolutely necessary
+
+### 2. Ockham's Razor - Entities should not be multiplied without necessity
+
+- Don't create endpoints you don't immediately need
+- Don't add DTO fields "just in case"
+- Every response field must have a current, concrete use
+
+### 3. YAGNI - You Aren't Gonna Need It
+
+- **Only define APIs for current features**
+- No "flexible" endpoints for hypothetical future needs
+- Skip optional parameters until actually required
+
+### 4. DRY - Don't Repeat Yourself
+
+- Reuse common DTO patterns (Page, Error)
+- Standardize validation rules across endpoints
+- Share response structures where applicable
+
+### 5. Single Responsibility Principle
+
+- One endpoint = one resource operation
+- Separate DTOs for request/response concerns
+- Don't mix unrelated data in same endpoint
+
+**API Design Reality Checks:**
+
+```
+❌ "Add this field for potential future use" → Only current requirements
+❌ "Support every possible query combination" → Start with essential filters
+❌ "Create flexible polymorphic endpoints" → Simple, specific endpoints
+✅ "Does the frontend need this right now?" → This is the decision filter
+```
+
+**Contract Red Flags (Remove if found):**
+- 🚫 Endpoints not mapped to current UI features
+- 🚫 DTO fields with no immediate consumer
+- 🚫 Complex nested routes beyond 2 levels
+- 🚫 "Flexible" parameters accepting any structure
+
+## Contract Definition Steps
+
 1. **Define RESTful endpoints**:
 
    ```yaml
@@ -125,5 +176,33 @@ Feature: $ARGUMENTS
    ```
 
 Save this contract as: `PRPs/contracts/{feature}-api-contract.md`
+
+## Contract Quality Checklist
+
+**Design Principle Compliance (Must Pass First):**
+- [ ] ✅ KISS: All endpoints simple and straightforward
+- [ ] ✅ Ockham's Razor: Every endpoint/field justified by current need
+- [ ] ✅ YAGNI: No endpoints/fields for hypothetical future use
+- [ ] ✅ DRY: Common patterns reused (Page, Error, validation)
+- [ ] ✅ SRP: Each endpoint has single, clear responsibility
+
+**Contract Completeness:**
+- [ ] All current UI features have corresponding endpoints
+- [ ] Request/Response DTOs match actual data flow
+- [ ] Validation rules cover all required fields
+- [ ] Error responses handle all failure scenarios
+- [ ] Status codes appropriate for each operation
+
+**Red Flags (Reject if found):**
+- [ ] 🚫 Endpoints with no current consumer
+- [ ] 🚫 DTO fields marked "for future extensibility"
+- [ ] 🚫 Complex nested routes (>2 levels)
+- [ ] 🚫 "Flexible" or "generic" endpoint designs
+
+**Integration Alignment:**
+- [ ] Backend team confirms feasibility
+- [ ] Frontend team confirms sufficiency
+- [ ] Both teams agree on validation rules
+- [ ] Error handling patterns established
 
 Share this file between backend and frontend teams for alignment.

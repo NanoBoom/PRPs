@@ -15,6 +15,45 @@ Create a comprehensive PRP that enables **one-pass implementation success** thro
 
 **Therefore**: Your research and context curation directly determines implementation success. Incomplete context = implementation failure.
 
+## Core Design Philosophy
+
+**These principles guide PRP creation. When in doubt, do less.**
+
+### 1. KISS - Keep It Simple, Stupid
+
+- Simple solutions always beat complex ones
+- If it takes more than 3 layers of abstraction to explain, redesign it
+- Deleting code is more valuable than adding code
+
+### 2. Ockham's Razor - Entities should not be multiplied without necessity
+
+- Every component, API, and abstraction layer must justify its existence
+- Default answer is "NO" unless there's solid evidence
+- When two solutions work equally well, choose the simpler one
+
+### 3. YAGNI - You Aren't Gonna Need It
+
+- **Only solve problems that exist RIGHT NOW**
+- Reject "maybe we'll need it later" features
+- Reject complexity added "for extensibility"
+- Requirements must be based on real data, not imagination
+
+**Reality Checks:**
+
+```
+❌ "This supports 100 edge cases" → Only handle cases that actually occur
+❌ "Build flexible framework for future needs" → Solve today's concrete problem
+❌ "Abstract everything for reusability" → Write straightforward code that works
+✅ "Does this feature solve a real, current problem?" → This is the filter
+```
+
+**Applied to PRP Creation:**
+
+- Research: Only investigate directly relevant patterns, not theoretical possibilities
+- Context: Only include files/docs actually needed for THIS feature
+- Tasks: Only steps required for core functionality, not "nice to have"
+- Validation: Only tests that verify essential behavior
+
 ## Research Process
 
 > During the research process, create clear tasks and spawn as many agents and subagents as needed using the batch tools. The deeper research we do here the better the PRP will be. we optminize for chance of success and not for speed.
@@ -80,6 +119,13 @@ Save as: `PRPs/{feature-name}.md`
 
 ## PRP Quality Gates
 
+### Design Philosophy Compliance (Must Pass First)
+
+- [ ] ✅ Solves a REAL, CURRENT problem (not hypothetical)
+- [ ] ✅ Solution is the SIMPLEST possible approach
+- [ ] ✅ No "future-proofing" complexity added
+- [ ] ✅ Every task/component justified by immediate need
+
 ### Context Completeness Check
 
 - [ ] Passes "No Prior Knowledge" test from template
@@ -100,6 +146,13 @@ Save as: `PRPs/{feature-name}.md`
 - [ ] File patterns point at specific examples to follow
 - [ ] URLs include section anchors for exact guidance
 - [ ] Task specifications use information-dense keywords from codebase
+
+### Red Flags (Reject PRP if found)
+
+- [ ] 🚫 "This could support..." (future speculation)
+- [ ] 🚫 Tasks for features not in current requirements
+- [ ] 🚫 "Flexible architecture for any use case"
+- [ ] 🚫 Abstraction layers without concrete immediate use
 
 ## Success Metrics
 
