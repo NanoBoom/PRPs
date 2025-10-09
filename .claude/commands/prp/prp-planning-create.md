@@ -27,6 +27,18 @@ Transform rough ideas into comprehensive PRDs with rich visual documentation.
 - Reject complexity added "for extensibility"
 - Requirements must be based on real data, not imagination
 
+### 4. DRY - Don't Repeat Yourself
+
+- Consolidate duplicated logic during transformation
+- But: don't force abstraction where duplication is clearer
+- Extract common patterns found during current state analysis
+
+### 5. Single Responsibility Principle
+
+- Each transformation task should change one thing
+- Don't mix refactoring with feature additions
+- Separate concerns in task breakdown
+
 **Reality Checks:**
 
 ```
