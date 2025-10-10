@@ -68,6 +68,7 @@ def main():
     try:
         # Read hook data from stdin
         input_data = json.load(sys.stdin)
+
     except json.JSONDecodeError as e:
         print(f"Failed to parse JSON input: {e}", file=sys.stderr)
         sys.exit(1)

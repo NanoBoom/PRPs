@@ -277,6 +277,59 @@ const server = Bun.serve({
       }
     }
 
+    // Serve Vue app static files
+    if (req.method === 'GET') {
+      // API and WebSocket paths should not be handled here
+      const isApiPath = url.pathname.startsWith('/api') ||
+                       url.pathname.startsWith('/events') ||
+                       url.pathname === '/stream';
+
+      if (!isApiPath) {
+        // Try to serve the file from Vue build output
+        const filePath = url.pathname === '/' ? '/index.html' : url.pathname;
+        const staticFile = Bun.file(`./client/dist${filePath}`);
+
+        if (await staticFile.exists()) {
+          // Determine content type
+          const ext = filePath.split('.').pop()?.toLowerCase();
+          const contentTypes: Record<string, string> = {
+            'html': 'text/html; charset=utf-8',
+            'js': 'application/javascript',
+            'mjs': 'application/javascript',
+            'css': 'text/css',
+            'json': 'application/json',
+            'png': 'image/png',
+            'jpg': 'image/jpeg',
+            'jpeg': 'image/jpeg',
+            'gif': 'image/gif',
+            'svg': 'image/svg+xml',
+            'ico': 'image/x-icon',
+            'woff': 'font/woff',
+            'woff2': 'font/woff2',
+            'ttf': 'font/ttf'
+          };
+
+          return new Response(staticFile, {
+            headers: {
+              'Content-Type': contentTypes[ext || ''] || 'application/octet-stream',
+              'Cache-Control': ext === 'html' ? 'no-cache' : 'public, max-age=31536000'
+            }
+          });
+        }
+
+        // For SPA routing, return index.html for any non-existent path
+        const indexFile = Bun.file('./client/dist/index.html');
+        if (await indexFile.exists()) {
+          return new Response(indexFile, {
+            headers: {
+              'Content-Type': 'text/html; charset=utf-8',
+              'Cache-Control': 'no-cache'
+            }
+          });
+        }
+      }
+    }
+
     // Default response
     return new Response('Multi-Agent Observability Server', {
       headers: { ...headers, 'Content-Type': 'text/plain' }

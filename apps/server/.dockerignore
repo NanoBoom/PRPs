@@ -1,0 +1,68 @@
+# Git
+.git
+.gitignore
+
+# Documentation
+*.md
+README*
+LICENSE
+docs/
+
+# Development files
+.env.local
+.env.*.local
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor directories and files
+.idea
+.vscode
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node modules (we'll install fresh in container)
+node_modules/
+client/node_modules/
+
+# Client development files we don't need
+client/.env.local
+client/*.log
+client/.vscode
+client/.idea
+
+# Build outputs that shouldn't be in image
+dist/
+build/
+*.tsbuildinfo
+
+# Test files
+**/*.test.*
+**/*.spec.*
+test/
+tests/
+__tests__/
+coverage/
+
+# Database files (will be mounted as volume)
+data/
+*.db
+*.db-*
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+
+# Docker files themselves
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# Development scripts
+dev.sh
+build.sh
+*.sh
